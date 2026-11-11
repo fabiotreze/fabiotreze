@@ -16,9 +16,6 @@ Minhas principais áreas de foco são:
 
 ### 🚀 Explore meus projetos
 
-🛡️ **[Arc Posture Review](https://github.com/fabiotreze/arc-posture-review)**  
-Um kit de avaliação de segurança que opera somente em modo de leitura para servidores habilitados pelo Azure Arc e SQL Server habilitado pelo Azure Arc, com análise local e plano de ação priorizado.
-
 ☁️ **[AzureArcBRTips](https://github.com/fabiotreze/AzureArcBRTips)**  
 Uma coleção em expansão de projetos, workbooks, scripts, modelos de implantação e orientações práticas sobre Azure Arc. Atualmente inclui:
 
