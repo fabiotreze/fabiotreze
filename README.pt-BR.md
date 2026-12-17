@@ -1,6 +1,6 @@
 # 👋 Olá! Boas-vindas ao meu espaço no GitHub
 
-[en-US — English](./README.md) · **pt-BR — Português (Brasil)**
+[en-US — English](./readme.md) · **pt-BR — Português (Brasil)**
 
 Este é meu espaço pessoal para estudos independentes, experimentos técnicos e projetos práticos de computação em nuvem. Aqui, aprendo na prática e compartilho recursos úteis com a comunidade.
 
