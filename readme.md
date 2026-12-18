@@ -18,7 +18,7 @@ My primary focus areas are:
 ☁️ **[AzureArcBRTips](https://github.com/fabiotreze/AzureArcBRTips)**  
 A collection of Azure and Azure Arc workbooks, scripts, deployment templates, and practical guides.
 
-- **Azure — Security Posture and Exposure Workbook · v1.0.0** — Review inventory, security posture, exposure signals, and telemetry coverage across selected Azure subscriptions. Start with the workbook in Azure Monitor. Optionally, export results with PowerShell and use the included Copilot prompt in Excel to build a verification plan.
+- **Azure — Security Posture and Exposure Workbook · v1.0.1** — Review inventory, security posture, exposure signals, and telemetry coverage across selected Azure subscriptions. Start with the workbook in Azure Monitor. Optionally, export results with PowerShell and use the included Copilot prompt in Excel to build a verification plan.
 - **Arc Agent Support Workbook** — Review agent version compliance, automatic upgrade health, Azure Advisor recommendations, Azure Policy, and extensions.
 - **SQL Server enabled by Azure Arc PAYG Readiness Workbook** — Review pay-as-you-go readiness, license type, Extended Security Updates (ESU), CSP consent, and connectivity.
 - **Azure Arc SQL Resource Reconciliation Workbook** — Review SQL resource relationships, Arc connectivity, extension health, and licensing metadata. Confirm potential discrepancies at the source.
