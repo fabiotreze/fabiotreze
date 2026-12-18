@@ -18,7 +18,7 @@ Minhas principais áreas de atuação são:
 ☁️ **[AzureArcBRTips](https://github.com/fabiotreze/AzureArcBRTips)**  
 Uma coleção de workbooks, scripts, templates de implantação e guias práticos sobre Azure e Azure Arc.
 
-- **Azure — Postura de segurança e exposição · v1.0.1** — Revise o inventário, a postura de segurança, os sinais de exposição e a cobertura de telemetria nas assinaturas selecionadas. Comece pelo workbook no Azure Monitor. Se quiser aprofundar a análise, exporte os resultados com PowerShell e use o prompt incluído com o Copilot no Excel para montar um plano de verificação.
+- **Azure — Postura de segurança e exposição** — Revise o inventário, a postura de segurança, os sinais de exposição e a cobertura de telemetria nas assinaturas selecionadas. Comece pelo workbook no Azure Monitor. Se quiser aprofundar a análise, exporte os resultados com PowerShell e use o prompt incluído com o Copilot no Excel para montar um plano de verificação.
 - **Arc Agent Support Workbook** — Revise a conformidade das versões dos agentes, o funcionamento das atualizações automáticas, as recomendações do Azure Advisor, o Azure Policy e as extensões.
 - **Workbook de prontidão PAYG — SQL Server habilitado pelo Azure Arc** — Avalie a prontidão para pagamento conforme o uso (PAYG), o tipo de licença, as Atualizações de Segurança Estendidas (ESU), o consentimento CSP e a conectividade.
 - **Workbook de reconciliação de recursos SQL no Azure Arc** — Revise os relacionamentos entre recursos SQL, a conectividade do Arc, a integridade das extensões e os metadados de licenciamento. Confirme eventuais divergências na fonte.
