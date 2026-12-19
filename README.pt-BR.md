@@ -1,51 +1,70 @@
-# 👋 Olá! Boas-vindas ao meu espaço no GitHub
+# Boas-vindas ao meu espaço no GitHub
 
 [en-US — English](./readme.md) · **pt-BR — Português (Brasil)**
 
-Este é meu espaço pessoal para estudos independentes, experimentos técnicos e projetos práticos de computação em nuvem. Aqui, aprendo na prática e compartilho recursos úteis com a comunidade.
+Este é meu espaço pessoal para compartilhar projetos, estudos e recursos técnicos sobre Azure e ambientes híbridos.
 
-Minhas principais áreas de atuação são:
+> Os projetos autorais apresentados neste perfil são pessoais e independentes, sem endosso institucional da Microsoft. Não são produtos nem documentação oficial. Os resultados são indicativos e exigem validação nas fontes oficiais.
 
-- **Infraestrutura e arquitetura no Azure**
-- **Segurança em nuvem, nuvem híbrida e Azure Arc**
-- **Automação e governança em nuvem**
-- **Engenharia de sistemas e criação de scripts**
+Os projetos podem apoiar atividades em ambientes corporativos. Sua adoção depende da avaliação e autorização da organização responsável pelo ambiente, considerando os requisitos, as permissões, os custos, a proteção dos dados e as limitações documentadas de cada projeto.
 
----
+## Áreas de interesse
 
-### 🚀 Explore meus projetos
+| ☁️ Azure | 🔐 Segurança | ⚙️ Automação | 🧭 Engenharia |
+| :-- | :-- | :-- | :-- |
+| Infraestrutura e arquitetura | Nuvem, nuvem híbrida e Azure Arc | Governança e operações | Sistemas e scripts |
 
-☁️ **[AzureArcBRTips](https://github.com/fabiotreze/AzureArcBRTips)**  
-Uma coleção de workbooks, scripts, templates de implantação e guias práticos sobre Azure e Azure Arc.
+## Projetos autorais
 
-- **Azure — Postura de segurança e exposição** — Revise o inventário, a postura de segurança, os sinais de exposição e a cobertura de telemetria nas assinaturas selecionadas. Comece pelo workbook no Azure Monitor. Se quiser aprofundar a análise, exporte os resultados com PowerShell e use o prompt incluído com o Copilot no Excel para montar um plano de verificação.
-- **Arc Agent Support Workbook** — Revise a conformidade das versões dos agentes, o funcionamento das atualizações automáticas, as recomendações do Azure Advisor, o Azure Policy e as extensões.
-- **Workbook de prontidão PAYG — SQL Server habilitado pelo Azure Arc** — Avalie a prontidão para pagamento conforme o uso (PAYG), o tipo de licença, as Atualizações de Segurança Estendidas (ESU), o consentimento CSP e a conectividade.
-- **Workbook de reconciliação de recursos SQL no Azure Arc** — Revise os relacionamentos entre recursos SQL, a conectividade do Arc, a integridade das extensões e os metadados de licenciamento. Confirme eventuais divergências na fonte.
+### [AzureArcBRTips](https://github.com/fabiotreze/AzureArcBRTips)
 
-Os guias dos projetos estão disponíveis em **inglês e português do Brasil**. Consulte o repositório para ver os pré-requisitos, as instruções de uso, o histórico de versões e as licenças.
+> Coleção de workbooks, scripts, templates de implantação e guias práticos para Azure e Azure Arc.
 
-Sugestões e contribuições são bem-vindas!
+| Recurso | O que ajuda a revisar | Observação |
+| :-- | :-- | :-- |
+| [🛡️ Postura de segurança e exposição](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/README.pt-BR.md) | Inventário, sinais de postura e exposição e cobertura de telemetria | Exportação opcional e fluxo com Copilot no Excel para preparar uma verificação |
+| [🔄 Arc Agent Support Workbook](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/README.pt-BR.md) | Versões dos agentes, atualizações automáticas, Azure Advisor, Azure Policy e extensões | A comparação de versões não determina suporte |
+| [💳 Prontidão PAYG do SQL Server habilitado pelo Azure Arc](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/README.pt-BR.md) | Licença, ESU, consentimento CSP e conectividade | Não determina direitos de uso nem cobrança |
+| [🔗 Reconciliação de recursos SQL no Azure Arc](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/README.pt-BR.md) | Relações, conectividade, integridade das extensões e metadados de licenciamento | Divergências exigem confirmação na fonte |
 
----
+Os guias estão disponíveis em inglês e português do Brasil. Antes do uso, consulte os pré-requisitos, permissões, efeitos de leitura e gravação, limitações e histórico de versões. Consulte o [aviso legal](https://github.com/fabiotreze/AzureArcBRTips/blob/main/DISCLAIMER.md), as [licenças](https://github.com/fabiotreze/AzureArcBRTips#license-and-citation) e a [política de segurança](https://github.com/fabiotreze/AzureArcBRTips/blob/main/SECURITY.md) do repositório.
 
-### 📢 Um aviso importante
+## Forks
 
-Estes são projetos pessoais e independentes, voltados a fins educacionais e experimentais. Não são documentação oficial e não são endossados pela Microsoft nem por qualquer outra organização.
+Estes repositórios são forks de projetos de terceiros. Mantêm a autoria, as licenças e os avisos dos respectivos projetos de origem.
 
-O conteúdo pode ser desenvolvido com auxílio de IA e é revisado pelo autor. É fornecido sem garantia. Revise antes de usar, confira as recomendações na documentação oficial e teste fora de produção.
+| Repositório | Projeto de origem |
+| :-- | :-- |
+| [arc_jumpstart_drops](https://github.com/fabiotreze/arc_jumpstart_drops) | [Azure/arc_jumpstart_drops](https://github.com/Azure/arc_jumpstart_drops) |
+| [frontiersquad-copilot](https://github.com/fabiotreze/frontiersquad-copilot) | [microsoft/frontiersquad-copilot](https://github.com/microsoft/frontiersquad-copilot) |
 
-Mantenha privados os dados do ambiente, incluindo exportações, relatórios e capturas de tela. Siga a política de segurança de cada repositório ao relatar vulnerabilidades.
+## Uso responsável
 
-### Licença
+> O conteúdo pode ser desenvolvido com auxílio de IA e é revisado pelo autor. É fornecido sem garantia. Revise antes de usar, confirme os requisitos na documentação oficial e teste fora de produção.
 
-Salvo indicação em contrário, a documentação original e os textos de perfil deste repositório estão licenciados sob [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](./LICENSE).
+Mantenha privados os dados do ambiente, incluindo exportações, relatórios e capturas de tela. Antes de processá-los com recursos de IA, confirme a autorização para esse tratamento e utilize somente contas e serviços organizacionais aprovados para aqueles dados. Respeite as regras aplicáveis de classificação, compartilhamento e retenção. Não envie dados corporativos ou de clientes por contas pessoais ou ambientes não autorizados.
 
-Ao compartilhar ou adaptar este conteúdo, credite [fabiotreze](https://github.com/fabiotreze), inclua o link da licença e indique as alterações. Os projetos vinculados mantêm suas próprias licenças. Marcas, logotipos e selos de terceiros não são abrangidos por esta licença.
+Sugestões e contribuições são bem-vindas. Compartilhe apenas exemplos sem dados sensíveis e siga a política de segurança do repositório afetado ao relatar vulnerabilidades. Para este perfil, consulte [SECURITY.md](./SECURITY.md).
 
----
+| Referência | Finalidade |
+| :-- | :-- |
+| [Microsoft Learn](https://learn.microsoft.com/) | Documentação técnica e recomendações oficiais |
+| [Código de Conduta Open Source da Microsoft](https://opensource.microsoft.com/codeofconduct/) | Padrões de participação em projetos open source |
+| [Política de vulnerabilidades da Microsoft](https://msrc.microsoft.com/create-report) | Reporte de vulnerabilidades em produtos, serviços e repositórios Microsoft |
+| [Diretrizes de marcas da Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) | Uso de nomes, marcas, logotipos e referências comerciais |
+| [Proteção de dados corporativos no Microsoft Copilot](https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection) | Controles aplicáveis ao uso corporativo do Copilot |
 
-### 🌐 Certificações e contato
+## Licença
 
-[![Certificações no Credly](https://img.shields.io/badge/Credly-Certifica%C3%A7%C3%B5es-FF6B00?logo=credly&logoColor=white)](https://www.credly.com/users/fabiotreze)
-[![Perfil no LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiotreze/)
+> [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](./LICENSE)
+
+Salvo indicação em contrário, os textos originais, a documentação e os diagramas produzidos neste repositório estão licenciados sob CC BY 4.0.
+
+Ao compartilhar ou adaptar este conteúdo, credite [fabiotreze](https://github.com/fabiotreze), inclua o link da licença e indique as alterações. Esta licença não cobre código ou arquivos de terceiros, projetos vinculados, marcas, logotipos ou selos sujeitos às respectivas licenças e regras.
+
+## Certificações e contato
+
+| Rede | Perfil |
+| :-- | :-- |
+| [![Credly](https://img.shields.io/badge/Credly-Certifica%C3%A7%C3%B5es-FF6B00?logo=credly&logoColor=white)](https://www.credly.com/users/fabiotreze) | Certificações e credenciais |
+| [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabiotreze/) | Experiência profissional e contato |
