@@ -20,14 +20,14 @@ Os projetos podem apoiar atividades em ambientes corporativos. Sua adoção depe
 
 > Coleção de workbooks, scripts, templates de implantação e guias práticos para Azure e Azure Arc.
 
-| Recurso | O que ajuda a revisar | Observação |
-| :-- | :-- | :-- |
-| [🛡️ Postura de segurança e exposição](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/README.pt-BR.md) | Inventário, sinais de postura e exposição e cobertura de telemetria | Exportação opcional e fluxo com Copilot no Excel para preparar uma verificação |
-| [🔄 Arc Agent Support Workbook](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/README.pt-BR.md) | Versões dos agentes, atualizações automáticas, Azure Advisor, Azure Policy e extensões | A comparação de versões não determina suporte |
-| [💳 Prontidão PAYG do SQL Server habilitado pelo Azure Arc](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/README.pt-BR.md) | Licença, ESU, consentimento CSP e conectividade | Não determina direitos de uso nem cobrança |
-| [🔗 Reconciliação de recursos SQL no Azure Arc](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/README.pt-BR.md) | Relações, conectividade, integridade das extensões e metadados de licenciamento | Divergências exigem confirmação na fonte |
+| Recurso | O que ajuda a revisar | Observação | Criado em | Última revisão |
+| :-- | :-- | :-- | :-- | :-- |
+| 🔄 [Arc Agent Support Workbook](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/README.pt-BR.md) | Versões do agente, atualizações automáticas, Azure Advisor, Azure Policy e extensões | Comparar versões não determina suporte. O inventário do Configuration Manager fica separado da telemetria do agente. | 2026-10-25 | [2026-12-20](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/CHANGELOG.md) |
+| 🛡️ [Postura de segurança e exposição](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/README.pt-BR.md) | Inventário, sinais de postura e exposição e cobertura de telemetria | Exportação opcional em PowerShell e uso do Copilot no Excel para preparar um plano de verificação. | 2026-12-17 | [2026-12-20](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/CHANGELOG.md) |
+| 💳 [Prontidão PAYG do SQL Server habilitado pelo Azure Arc](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/README.pt-BR.md) | Licenciamento, ESU, consentimento CSP e conectividade | Não determina direitos de licenciamento nem cobrança. | 2026-11-02 | [2026-12-19](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/CHANGELOG.md) |
+| 🔗 [Reconciliação de recursos SQL no Azure Arc](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/README.pt-BR.md) | Relacionamentos, conectividade, integridade da extensão e metadados de licenciamento | Confirme as divergências na fonte. | 2026-11-07 | [2026-12-19](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/CHANGELOG.md) |
 
-Os guias estão disponíveis em inglês e português do Brasil. Antes do uso, consulte os pré-requisitos, permissões, efeitos de leitura e gravação, limitações e histórico de versões. Consulte o [aviso legal](https://github.com/fabiotreze/AzureArcBRTips/blob/main/DISCLAIMER.md), as [licenças](https://github.com/fabiotreze/AzureArcBRTips#license-and-citation) e a [política de segurança](https://github.com/fabiotreze/AzureArcBRTips/blob/main/SECURITY.md) do repositório.
+Os guias estão disponíveis em inglês e português do Brasil. Antes do uso, consulte os pré-requisitos, permissões, efeitos de leitura e gravação, limitações e histórico de versões. Consulte o [aviso legal](https://github.com/fabiotreze/AzureArcBRTips/blob/main/DISCLAIMER.md#aviso-legal), as [licenças](https://github.com/fabiotreze/AzureArcBRTips#licenses) e a [política de segurança](https://github.com/fabiotreze/AzureArcBRTips/blob/main/SECURITY.md) do repositório.
 
 ## Forks
 
