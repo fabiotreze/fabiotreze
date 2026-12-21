@@ -4,7 +4,7 @@
 
 This is my personal space for sharing projects, studies and technical resources about Azure and hybrid environments.
 
-> The original projects presented in this profile are personal and independent, without institutional endorsement by Microsoft. They are not official products or documentation. Results are indicative and require validation against official sources.
+> Independent project, not affiliated with or endorsed by Microsoft. The original projects presented in this profile are personal; they are not official Microsoft products or documentation. Results are indicative and require validation against official sources.
 
 These projects may support activities in corporate environments. Adoption requires assessment and authorization by the organization responsible for the environment, considering each project's documented requirements, permissions, costs, data protection requirements and limitations.
 
@@ -22,10 +22,10 @@ These projects may support activities in corporate environments. Adoption requir
 
 | Resource | What it helps review | Note | Created | Last revision |
 | :-- | :-- | :-- | :-- | :-- |
-| 🛡️ [Security Posture and Exposure](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/README.md) | Inventory, posture and exposure signals, and telemetry coverage | Optional PowerShell export and Copilot in Excel workflow to prepare a verification plan. | 2026-12-17 | [2026-12-20](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/CHANGELOG.md) |
-| 🔄 [Arc Agent Support Workbook](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/README.md) | Agent versions, automatic upgrades, Azure Advisor, Azure Policy and extensions | Version comparisons do not determine support. Configuration Manager inventory is separate from agent telemetry. | 2026-10-25 | [2026-12-20](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/CHANGELOG.md) |
-| 💳 [SQL Server enabled by Azure Arc PAYG Readiness](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/README.md) | Licensing, ESU, CSP consent and connectivity | Does not determine license entitlement or billing. | 2026-11-02 | [2026-12-19](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/CHANGELOG.md) |
-| 🔗 [Azure Arc SQL Resource Reconciliation](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/README.md) | Relationships, connectivity, extension health and licensing metadata | Confirm discrepancies at the source. | 2026-11-07 | [2026-12-19](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/CHANGELOG.md) |
+| 🛡️ [Azure Security Posture and Exposure](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/README.md) | Inventory, posture and exposure signals, and telemetry coverage | Optional PowerShell export and Copilot in Excel workflow to prepare a verification plan. | 2026-12-17 | [2026-12-21](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/azure-security-posture-and-exposure/CHANGELOG.md) |
+| 🔄 [Azure Arc Connected Machine Agent Versions](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/README.md) | Agent versions, automatic upgrades, Azure Advisor, Azure Policy and extensions | Version comparisons do not determine support. Configuration Manager inventory is separate from agent telemetry. | 2026-10-25 | [2026-12-21](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-agent-support/CHANGELOG.md) |
+| 💳 [Azure Arc SQL Server PAYG Readiness](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/README.md) | Licensing, ESU, CSP consent and connectivity | Does not determine license entitlement or billing. | 2026-11-02 | [2026-12-21](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-payg-readiness/CHANGELOG.md) |
+| 🔗 [Azure Arc SQL Resource Reconciliation](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/README.md) | Relationships, connectivity, extension health and licensing metadata | Confirm discrepancies at the source. | 2026-11-07 | [2026-12-21](https://github.com/fabiotreze/AzureArcBRTips/blob/main/workbooks/arc-sql-resource-reconciliation/CHANGELOG.md) |
 
 Guides are available in English and Brazilian Portuguese. Before use, review prerequisites, permissions, read and write effects, limitations and version history. The repository provides a [disclaimer](https://github.com/fabiotreze/AzureArcBRTips/blob/main/DISCLAIMER.md), [licenses](https://github.com/fabiotreze/AzureArcBRTips/blob/main/README.en-US.md#licenses) and [security policy](https://github.com/fabiotreze/AzureArcBRTips/blob/main/SECURITY.md).
 
@@ -40,7 +40,9 @@ These repositories are forks of third-party projects. They retain the authorship
 
 ## Responsible use
 
-> Content may be developed with AI assistance and is reviewed by the author. It is provided without warranty. Review it before use, verify requirements against official documentation and test outside production.
+> Created with AI assistance; AI-generated content may be inaccurate. Review the results before you share or use them. Whoever uses the results is responsible for analyzing them and for where and how they are used.
+
+The content is provided without warranty. Verify requirements against official documentation and test outside production.
 
 Keep environment data private, including exports, reports and screenshots. Before processing it with AI features, confirm authorization for that processing and use only organizational accounts and services approved for that data. Follow applicable classification, sharing and retention requirements. Do not send corporate or customer data through personal accounts or unauthorized environments.
 
