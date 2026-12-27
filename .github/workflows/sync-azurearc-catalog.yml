@@ -1,0 +1,49 @@
+name: Sync AzureArcBRTips catalog
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sync-azurearc-catalog.yml']
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-azurearc-catalog
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Validate and render both catalogs
+        run: |
+          source="$RUNNER_TEMP/azurearc-source"
+          output="$RUNNER_TEMP/catalog-render"
+          git clone --depth 1 --branch main             https://github.com/fabiotreze/AzureArcBRTips.git "$source"
+          python3 -B "$source/scripts/sync_profile_catalog.py"             --source-root "$source" --profile-root . --output-dir "$output"
+          cp "$output/readme.md" "$output/README.pt-BR.md" .
+          git diff --check
+          git diff -- readme.md README.pt-BR.md
+
+      - name: Publish only if the catalog changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- readme.md README.pt-BR.md
+          if git diff --cached --quiet; then
+            echo 'Catalog already up to date.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]'             -c user.email='41898282+github-actions[bot]@users.noreply.github.com'             commit -m 'Sync AzureArcBRTips profile catalog'
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:refs/heads/main
